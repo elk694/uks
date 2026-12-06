@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vasko6513-glitch.github.io/uks/sitemap.xml
